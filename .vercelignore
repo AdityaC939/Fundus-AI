@@ -1,0 +1,12 @@
+# The website deploy only needs index.html, app.html, static/ and vercel.json.
+python/
+rtl/
+sim/
+fpga/
+results/
+data/
+weights/
+build/
+CLAUDE.md
+PLAN.md
+requirements.txt

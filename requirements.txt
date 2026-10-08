@@ -1,0 +1,16 @@
+# FundusAI FPGA precision study (Python 3.10-3.13)
+numpy
+torch>=2.1          # float8 dtypes used for cross-checks
+timm
+opencv-python-headless
+pillow
+safetensors
+huggingface_hub
+matplotlib
+pytest
+# open-source FPGA flow for the Tang Nano 1K (no vendor tools needed)
+yowasp-yosys
+yowasp-nextpnr-himbaechel-gowin
+apycula
+# also needed, not on pip: Icarus Verilog (iverilog) for simulation,
+# openFPGALoader (or Gowin Programmer) for flashing

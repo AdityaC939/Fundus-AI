@@ -1,0 +1,17 @@
+format,component,mapping,LUT,ALU,MUX2,FF
+int8,multiplier,default,333,16,202,0
+int8,multiplier,booth,311,15,206,0
+posit8,multiplier,default,165,43,38,0
+posit8,multiplier,booth,177,42,53,0
+fp8_e4m3,multiplier,default,138,28,65,0
+fp8_e4m3,multiplier,booth,172,27,96,0
+fp8_e5m2,multiplier,default,139,25,86,0
+fp8_e5m2,multiplier,booth,139,25,86,0
+int8,accumulator (32-bit parallel),default,0,32,0,32
+int8,accumulator (32-bit parallel),booth,0,32,0,32
+posit8,"accumulator (128-bit quire, bit-serial)",default,56,24,24,164
+posit8,"accumulator (128-bit quire, bit-serial)",booth,56,24,24,164
+fp8_e4m3,"accumulator (48-bit Kulisch, bit-serial)",default,35,18,5,80
+fp8_e4m3,"accumulator (48-bit Kulisch, bit-serial)",booth,35,18,5,80
+fp8_e5m2,"accumulator (80-bit Kulisch, bit-serial)",default,50,21,17,114
+fp8_e5m2,"accumulator (80-bit Kulisch, bit-serial)",booth,50,21,17,114

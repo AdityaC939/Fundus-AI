@@ -1,0 +1,11 @@
+# study data and downloads (dataset licence / size; weights are on Hugging Face)
+data/
+weights/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.vcd
+# smoke-test outputs (random weights, meaningless)
+results/*_smoke*
+results/*_smoke/

@@ -1,0 +1,5 @@
+format,LUT4,ALU (carry-chain bits),flip-flops,BSRAM blocks,MUX2 (wide-mux helpers),nextpnr LUT4 used,nextpnr DFF used,Fmax MHz,bitstream
+int8,893,145,190,4,561,1055,190,42.93,build/int8/selftest_int8.fs
+posit8,545,163,322,4,155,737,322,83.9,build/posit8/selftest_posit8.fs
+fp8_e4m3,370,143,238,4,73,542,238,83.82,build/fp8_e4m3/selftest_fp8_e4m3.fs
+fp8_e5m2,365,143,270,4,67,531,270,88.16,build/fp8_e5m2/selftest_fp8_e5m2.fs

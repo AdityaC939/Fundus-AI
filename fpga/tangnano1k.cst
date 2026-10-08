@@ -1,0 +1,13 @@
+// Pin constraints for the Sipeed Tang Nano 1K (GW1NZ-LV1QN48C6/I5).
+// Clock: 27 MHz oscillator on pin 47 (GCLKT_0).
+// RGB LED (active low): red 9, green 11, blue 10 (Sipeed schematic).
+// The design flashes red, green, blue once at power-up: if the colours come out
+// in a different order, swap the pin numbers below to match what you see.
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "led_r" 9;
+IO_PORT "led_r" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_g" 11;
+IO_PORT "led_g" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_b" 10;
+IO_PORT "led_b" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
